@@ -28,6 +28,16 @@ export default function Navbar() {
       <div className="flex items-center gap-4">
         {user && (
           <>
+            <NavLink to="/suggest-question"
+              className={({ isActive }) =>
+                `text-sm font-medium transition hidden sm:block ${
+                  isActive
+                    ? 'text-indigo-500 dark:text-indigo-400'
+                    : dark ? 'text-indigo-300/70 hover:text-indigo-200' : 'text-gray-500 hover:text-gray-800'
+                }`
+              }>
+              💡 Suggest Question
+            </NavLink>
             <div className="flex items-center gap-2">
               <div className="w-7 h-7 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white text-xs font-bold">
                 {user.name?.[0]?.toUpperCase()}

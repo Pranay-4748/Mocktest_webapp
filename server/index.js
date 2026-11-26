@@ -41,7 +41,9 @@ import subjectRoutes     from './routes/subject.routes.js';
 import analyticsRoutes   from './routes/analytics.routes.js';
 import attemptsRoutes    from './routes/attempts.routes.js';
 import studentTestRoutes from './routes/student.test.routes.js';
-import resultRoutes      from './routes/result.routes.js';
+import resultRoutes              from './routes/result.routes.js';
+import questionRequestStudentRoutes from './routes/questionRequest.student.routes.js';
+import questionRequestAdminRoutes   from './routes/questionRequest.admin.routes.js';
 
 app.use('/api/auth', authRoutes);
 app.use('/api/admin/auth', adminAuthRoutes);
@@ -52,6 +54,8 @@ app.use('/api/admin/analytics', analyticsRoutes);
 app.use('/api/admin/attempts',  attemptsRoutes);
 app.use('/api/tests',   studentTestRoutes);
 app.use('/api/results', resultRoutes);
+app.use('/api/student/question-requests', questionRequestStudentRoutes);
+app.use('/api/admin/question-requests',   questionRequestAdminRoutes);
 
 app.get('/api/health', (req, res) => res.json({ status: 'OK' }));
 

@@ -13,6 +13,7 @@ import AdminLoginPage from './pages/auth/AdminLoginPage';
 
 // Student Pages
 import DashboardPage from './pages/student/DashboardPage';
+import SuggestQuestionPage from './pages/student/SuggestQuestionPage';
 import TestListPage from './pages/student/TestListPage';
 import TestPage from './pages/student/TestPage';
 import ResultPage from './pages/student/ResultPage';
@@ -24,6 +25,7 @@ import ManageQuestions    from './pages/admin/ManageQuestions';
 import ManageUsers        from './pages/admin/ManageUsers';
 import AnalyticsDashboard from './pages/admin/AnalyticsDashboard';
 import QuestionBank       from './pages/admin/QuestionBank';
+import QuestionRequests   from './pages/admin/QuestionRequests';
 
 export default function App() {
   return (
@@ -43,6 +45,7 @@ export default function App() {
             <Route path="/tests" element={<TestListPage />} />
             <Route path="/tests/:id" element={<TestPage />} />
             <Route path="/results/:id" element={<ResultPage />} />
+            <Route path="/suggest-question" element={<SuggestQuestionPage />} />
           </Route>
 
           {/* Admin Protected */}
@@ -54,6 +57,7 @@ export default function App() {
               <Route path="/admin/questions" element={<QuestionBank />} />
               <Route path="/admin/tests/:id/questions" element={<ManageQuestions />} />
               <Route path="/admin/users" element={<ManageUsers />} />
+              <Route path="/admin/question-requests" element={<QuestionRequests />} />
             </Route>
           </Route>
 
